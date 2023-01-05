@@ -1,1 +1,0 @@
-this is the server that we use to connect the docker containers
