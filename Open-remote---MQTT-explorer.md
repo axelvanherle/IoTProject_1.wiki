@@ -2,6 +2,8 @@
 
 We first tryed to make a connection with UDP but after trying we found out that it was very diffuclt to connect it with open remote. Because of that reason we tried to use mqtt explorer.
 
+
+
 # MQTT explorer
 
 we were unable to establish a successful connection with mqtt explorer and openremote.
